@@ -14,12 +14,12 @@
 
 ### Tutorials and Instructions
 
-* [Howto: Semantic Versioning](Howto:-Semantic-Versioning)
-* [Howto: Creating an eMoflon Release](Howto:-Release-eMoflon)
-* [Howto: Auto-running the testsuites](Howto:-eMoflon-Testsuites)
+* [Howto: Semantic Versioning](Howto-on-Semantic-Versioning)
+* [Howto: Creating an eMoflon Release](Howto-on-Release-eMoflon)
+* [Howto: Auto-running the testsuites](Howto-on-eMoflon-Testsuites)
 * [Best Practices for Eclipse Plugin Development](Best-Practices-for-Eclipse-Plugin-Development)
 
 ### Current Development Activities
 
-* [Discussion: MOSL-SDM](Discussion:-MOSL-SDM)
-* [Discussion: Release Process](Discussion:-Release-Process)
+* [Discussion: MOSL-SDM](Discussion-on-MOSL-SDM)
+* [Discussion: Release Process](Discussion-on-Release-Process)
