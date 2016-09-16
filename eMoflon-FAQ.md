@@ -1,0 +1,41 @@
+### How do I solve validation problems?
+
+Of course, this highly depends on your concrete specification, but we have collected a number of typical solutions [here](Solving-Validation-Errors).
+
+### How can I export my metamodels in EA as graphics?
+
+* You may copy and paste directly from EA to e.g. PowerPoint.
+* You may select *File -> Print to PDF...*
+* You may use the [SVG Diagram Export Add-In](http://community.sparxsystems.com/community-resources/706-svg-diagram-export-add-in) to create SVG files
+
+### Why don't I see the most recent eMoflon beta version in the Eclipse update dialog?
+
+Eclipse caches state information about update sites.
+This may lead to the situation that the [actual version of eMoflon](http://www.moflon.org/fileadmin/download/moflon-ide/eclipse-plugin/beta/version.txt) does not conform to the version displayed inside Eclipse's update dialog.
+
+**Solution**: 
+- You may try to restart eclipse using *eclipse -clean*.
+- You may claer the global Eclipse cache by removing the folder **%HOME%/.eclipse/org.eclipse.oomph.p2/cache**
+
+### When trying to install eMoflon (>=2.13.0), I get the error 'Missing bundle org.eclipse.emf.mwe2.launch'
+
+![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/Eclipse_error_message_missing_xtext.png)
+
+**Solution**:
+- From version 2.13.0 on, eMoflon requires XText support, which can be easily installed from the Eclipse marketplace.
+
+### Why is my eMoflon EA addin not being loaded?
+
+In some cases the EA addin may not be loaded. When taking a look at *Extensions -> Manage Addins...*, you may recognize an error message such as "Error - Missing (0x800401f3)":
+![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/EA_missing_addin.PNG)
+
+**Solution 1:** Check that you have installed .NET version 4.5 or above.
+
+**Solution 2:** Re-install the eMoflon addin.
+
+**Solution 3:** Add the following registry key-value pair to your registry: 
+ * Key: *HKEY_CURRENT_USER/Software/Sparx Systems/EAAddins/EAEcoreAddin* 
+ * Value: *EAEcoreAddin.Main*
+![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/eMoflonRegistryFixHighlight.png)
+
+**Solution 3:** Some people reported that starting EA using a second Windows user may help [see here](Using-EA-With-A-Second-Windows-Account).
