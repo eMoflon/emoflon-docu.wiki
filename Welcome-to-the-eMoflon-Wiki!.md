@@ -14,9 +14,10 @@
 
 ### Tutorials and Instructions
 
+* [Howto: Semantic Versioning](Howto-Semantic-Versioning)
 * [Howto: Creating an eMoflon Release](Howto-Release-eMoflon)
-  * [Semantic Versioning](Howto-Semantic-Versioning)
 * [Howto: Auto-running the testsuites](Howto-Autotesting)
+* [Eclipse Plugin Development](Eclipse-Plugin-Development)
 
 ### Current Development Activities
 
