@@ -1,5 +1,3 @@
-Welcome to the emoflon-docu wiki!
-
 ## eMoflon User Resources
 
 * [eMoflon FAQ](eMoflon-FAQ)
