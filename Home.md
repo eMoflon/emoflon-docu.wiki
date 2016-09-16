@@ -1,1 +1,27 @@
-Welcome to the emoflon-docu wiki!
+# Welcome to the emoflon-docu wiki!
+
+## eMoflon User Resources
+
+* [eMoflon FAQ](eMoflon-FAQ)
+* [Howto: Solving Validation Errors](Howto-Solving-Validation-Errors)
+
+## eMoflon Developer Resources
+
+### Hacker Days
+
+* [May 2015](Hacker-Days-2015-05)
+* [July 2015](Hacker-Days-2015-07)
+* [April 2016](Hacker-Days-2016-04)
+* [Upcoming](Hacker-Days-Upcoming)
+
+### Tutorials and Instructions
+
+* [Howto: Semantic Versioning](Howto-on-Semantic-Versioning)
+* [Howto: Creating an eMoflon Release](Howto-on-Release-eMoflon)
+* [Howto: Auto-running the testsuites](Howto-on-eMoflon-Testsuites)
+* [Best Practices for Eclipse Plugin Development](Best-Practices-for-Eclipse-Plugin-Development)
+
+### Current Development Activities
+
+* [Discussion: MOSL-SDM](Discussion-on-MOSL-SDM)
+* [Discussion: Release Process](Discussion-on-Release-Process)
