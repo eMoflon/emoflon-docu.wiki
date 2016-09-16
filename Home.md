@@ -25,3 +25,4 @@
 
 * [Discussion: MOSL-SDM](Discussion-on-MOSL-SDM)
 * [Discussion: Release Process](Discussion-on-Release-Process)
+* [Discussion: Modularization](Discussion-on-Modularization)
