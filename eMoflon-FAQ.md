@@ -38,4 +38,4 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
  * Value: *EAEcoreAddin.Main*
 ![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/eMoflonRegistryFixHighlight.png)
 
-**Solution 3:** Some people reported that starting EA using a second Windows user may help [see here](Using-EA-With-A-Second-Windows-Account).
+**Solution 3:** Some people reported that starting EA using a second Windows user may help [see here](Howto-on-Using-EA-With-A-Second-Windows-Account).
