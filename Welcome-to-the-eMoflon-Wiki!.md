@@ -22,4 +22,4 @@
 ### Current Development Activities
 
 * [Discussion: MOSL-SDM](Discussion:-MOSL-SDM)
-* [Discussion: Release Process](wiki/Discussion:-Release-Process)
+* [Discussion: Release Process](Discussion:-Release-Process)
