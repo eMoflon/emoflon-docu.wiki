@@ -1,4 +1,4 @@
-# Welcome to the emoflon-docu wiki!
+# Welcome to the eMoflon Wiki!
 
 ## eMoflon User Resources
 
