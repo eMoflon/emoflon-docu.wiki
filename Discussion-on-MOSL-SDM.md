@@ -48,3 +48,99 @@ This page summarizes all activities around the development of MOSL-SDM, the new 
 ( [link to PDF](https://github.com/eMoflon/emoflon/raw/master/images/ControlFlow_metamodel_2016-04-11.pdf) )
 
 ![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/ControlFlow_metamodel_2016-04-11.png)
+
+## Example: DoubleLinkedList
+
+```
+package org.moflon.demo.doublelinkedlist;
+
+// import x.y.z.MyClass; //<-- RK: Do we want something like this?
+
+// Some one-line comment
+/*
+ * Some multi-line comment
+ */ 
+
+// RK: I guess we may assume that 'class', 'package', ... can be treated as reserved words
+class List
+{
+    -elements-> 0..* : Node
+    
+    name : EString
+}
+
+class Node
+{
+    -next-> 0..1 : Node [opposite = prev]
+    -prev-> 0..1 : Node [opposite = next]
+    
+    -container-<> : List
+    
+    label : EString
+    
+    void deleteNode()
+    {
+        // (1) Option 1: 'Anonymous' patterns
+        // RK: It might be challenging to handle variables and variable scopes properly.
+        #invoke {
+            this : Node
+            next : Node
+            newNext : Node
+            
+            #remove this -next-> next
+            #remove next -next-> newNext
+            
+            #add this -next-> next
+            
+        }
+        // Option (2): Explicit invocation with parameter binding
+        #invoke deleteNodePattern(this)
+
+        return; // optional
+    }
+    
+    #pattern deleteNodePattern (this : Node) {
+        this : Node
+        next : Node
+        newNext : Node
+        
+        #del this -next-> next
+        #del next -next-> newNext
+        
+        #add this -next-> next
+    }
+    
+    /**
+     * Inserts a node after this node
+     * 
+     * @param newNode the to to be inserted after this node
+     * @return 'newNode'. Allows to chain invocations.
+     */
+    Node insertNodeAfter (newNode : Node)
+    {
+        #invoke {
+            this : Node
+            next : Node
+            
+            #del this -next-> next
+            #add this -next-> newNode
+            #add newNode -next-> next
+        }
+        return newNode; 
+    }
+    
+    Node insertNodeBefore (newNode : Node)
+    {
+        #invoke {
+            this : Node
+            prev : Node
+            
+            #del this -prev-> prev
+            #add this -prev-> newNode
+            #add newNode -prev-> prev
+        }
+        return newNode; //Could be used to chain calls of insertNodeAfter and insertNodeBefore
+    }
+    
+}
+```
