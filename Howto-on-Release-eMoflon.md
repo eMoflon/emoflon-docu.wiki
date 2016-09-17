@@ -12,7 +12,9 @@ The following subsections describe the minimal steps that are required for build
 * EA addin
  * Install (fresh/upgrade)
  * Open Ecore / SDM / TGG diagrams
-* Create tag under *tags/emoflon_X.Y.Z*
+* Create tag via https://github.com/eMoflon/emoflon-tool/releases/
+ * Tag name: emoflon_x.y.z
+ * Name: eMoflon x.y.z
 
 ### Stable release
 All conditions for *Beta* apply - additionally:
