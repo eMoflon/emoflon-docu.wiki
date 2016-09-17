@@ -2,9 +2,11 @@ This page describes how to deploy eMoflon locally and how to prepare a new updat
 
 ## Release Guidelines for eMoflon
 
+The following subsections describe the minimal steps that are required for building a public beta or stable release.
+
 ### Beta release
 * Eclipse plugin
- * [All tests green](How-To: Autotesting Framework)
+ * [All tests green](Howto-on-eMoflon-Testsuites)
  * Test bootstrapping:
   * Deploy from autotest Developer Workspace
 * EA addin
@@ -50,6 +52,7 @@ All conditions for *Beta* apply - additionally:
 
 ## Preparing a Local Release
 
+1. Switch to the eMoflon target definition (*Workspace -> Preferences -> Plug-in Development/Target Platform -> Tick moflon*)
 1. Make sure your workspace is error-free
 1. Open the **eMoflon menu**
 1. Select **Deploy eMoflon...**
