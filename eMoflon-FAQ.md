@@ -11,15 +11,15 @@ Of course, this highly depends on your concrete specification, but we have colle
 ### Why don't I see the most recent eMoflon beta version in the Eclipse update dialog?
 
 Eclipse caches state information about update sites.
-This may lead to the situation that the [actual version of eMoflon](http://www.moflon.org/fileadmin/download/moflon-ide/eclipse-plugin/beta/version.txt) does not conform to the version displayed inside Eclipse's update dialog.
+This may lead to the situation that the [actual version of eMoflon](https://emoflon.github.io/eclipse-plugin/beta/version.txt) does not conform to the version displayed inside Eclipse's update dialog.
 
 **Solution**: 
 - You may try to restart eclipse using *eclipse -clean*.
-- You may claer the global Eclipse cache by removing the folder **%HOME%/.eclipse/org.eclipse.oomph.p2/cache**
+- You may clear the global Eclipse cache by removing the folder **%HOME%/.eclipse/org.eclipse.oomph.p2/cache**
 
 ### When trying to install eMoflon (>=2.13.0), I get the error 'Missing bundle org.eclipse.emf.mwe2.launch'
 
-![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/Eclipse_error_message_missing_xtext.png)
+![](https://raw.githubusercontent.com/eMoflon/emoflon-docu/master/wiki/images/Eclipse_error_message_missing_xtext.png)
 
 **Solution**:
 - From version 2.13.0 on, eMoflon requires XText support, which can be easily installed from the Eclipse marketplace.
@@ -27,7 +27,7 @@ This may lead to the situation that the [actual version of eMoflon](http://www.m
 ### Why is my eMoflon EA addin not being loaded?
 
 In some cases the EA addin may not be loaded. When taking a look at *Extensions -> Manage Addins...*, you may recognize an error message such as "Error - Missing (0x800401f3)":
-![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/EA_missing_addin.PNG)
+![](https://raw.githubusercontent.com/eMoflon/emoflon-docu/master/wiki/images/EA_missing_addin.PNG)
 
 **Solution 1:** Check that you have installed .NET version 4.5 or above.
 
@@ -36,6 +36,6 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
 **Solution 3:** Add the following registry key-value pair to your registry: 
  * Key: *HKEY_CURRENT_USER/Software/Sparx Systems/EAAddins/EAEcoreAddin* 
  * Value: *EAEcoreAddin.Main*
-![](https://raw.githubusercontent.com/eMoflon/emoflon/master/images/eMoflonRegistryFixHighlight.png)
+![](https://raw.githubusercontent.com/eMoflon/emoflon-docu/master/wiki/images/eMoflonRegistryFixHighlight.png)
 
 **Solution 3:** Some people reported that starting EA using a second Windows user may help [see here](Howto-on-Using-EA-With-A-Second-Windows-Account).
