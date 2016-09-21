@@ -20,6 +20,7 @@
 * [Howto: Creating an eMoflon Release](Howto-on-Release-eMoflon)
 * [Howto: Auto-running the testsuites](Howto-on-eMoflon-Testsuites)
 * [Best Practices for Eclipse Plugin Development](Best-Practices-for-Eclipse-Plugin-Development)
+* [Best Practices for Git](Best-Practices-for-Git)
 
 ### Current Development Activities
 
