@@ -45,4 +45,4 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
 **Answer:** You may work with either Antlr 3 or Antlr 4 within the same Eclipse plugin project, when using eMoflon.
  * Antlr 4 is provided via the bundle *org.stringtemplate* (should be contained in the eMoflon update site, originally from http://gervarro.org/external)
  * Antlr 3 is provided via the bunlde *org.moflon.core.utilities*.
- * If you encounter problems in your setup, please contact us via the issue tracker or via contact AT emoflon DOT org
+ * If you encounter problems in your setup, please contact us via the issue tracker (https://github.com/eMoflon/emoflon-tool/issues) or mail to contact AT emoflon DOT org
