@@ -51,12 +51,13 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
 **Problem:** Eclipse will not let you install eMoflon and Democles in parallel if the version of the latter mismatches the Democles version required by eMoflon.
 
 **Solution:** Integrate Democles into your current platform by using the *Target Platform* mechanism of Eclipse:
+
 1. *Windows -> Preferences -> Plug-in Development/Target Platform*
 1. *Add*
 1. *Current Target -> Next*
 1. Choose an appropriate name (e.g., *Democles-enabled Platform*)
 1. *Add -> Software Site* (Repeat for each of the following bullets)
-   * http://gervarro.org/external/ -> StringTemplate
-   * http://gervarro.org/democles/integration-0.5.0/ (IMPORTANT: *Untick* Include required Software (buggy))
+   - http://gervarro.org/external/ -> StringTemplate
+   - http://gervarro.org/democles/integration-0.5.0/ (IMPORTANT: *Untick* Include required Software (buggy))
 1. *Finish*
-1. *Tick* your shiny new Democles-enabled platform.
+1. *Tick* your shiny new Democles-enabled platform. After closing the dialog, a full build of your workspace should be triggered.
