@@ -56,7 +56,7 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
 1. *Current Target -> Next*
 1. Choose an appropriate name (e.g., *Democles-enabled Platform*)
 1. *Add -> Software Site* (Repeat for each of the following bullets)
- * http://gervarro.org/external/ -> StringTemplate
- * http://gervarro.org/democles/integration-0.5.0/ (IMPORTANT: *Untick* Include required Software (buggy))
+   * http://gervarro.org/external/ -> StringTemplate
+   * http://gervarro.org/democles/integration-0.5.0/ (IMPORTANT: *Untick* Include required Software (buggy))
 1. *Finish*
 1. *Tick* your shiny new Democles-enabled platform.
