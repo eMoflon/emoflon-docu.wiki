@@ -5,11 +5,17 @@ This page describes how to deploy eMoflon locally and how to prepare a new updat
 The following subsections describe the minimal steps that are required for building a public beta or stable release.
 
 ### Beta release
+* Install current (or appropriate) version of eMoflon
+* Create a fresh/empty workspace
+* Checkout eMoflon (all modules, incl. MOSL)
+* Update target definition:
+ * *Windows -> Preferences -> Plug-In Development/Target Platform*; Tick *moflon*; *Edit*; *Update*
 * Eclipse plugin
  * [All tests green](Howto-on-eMoflon-Testsuites)
  * Test bootstrapping:
   * Deploy from autotest Developer Workspace
-* EA addin
+* EA addin (only if changed)
+ * Build addin in Visual Studio
  * Install (fresh/upgrade)
  * Open Ecore / SDM / TGG diagrams
 * Create tag via https://github.com/eMoflon/emoflon-tool/releases/
@@ -26,7 +32,7 @@ All conditions for *Beta* apply - additionally:
   * Code Review
     * Check for critical warnings (deprecation etc.) and get rid of easy-to-solve warnings (as good as possible)
     * Check Manifest.MF files: (i) no import package declarations, (ii) no explicit version numbers to eMoflon dependencies
-  * Execute the tests for *Eclipse Mars* and the latest version of *Eclipse Kepler* (pre-previous release)
+  * Execute the tests for *Eclipse Mars* (in addition to *Eclipse Neon*)
     * This should reveal whether certain dependencies (esp. to EMF are set to too high values)
   * Test all menu entries
     * Visualization (SDM, TGG, Ecore)
@@ -48,9 +54,7 @@ All conditions for *Beta* apply - additionally:
     * esp. Object-variable dialog: nested attribute constraints
   * TGG
     * esp. Rule refinement
-* Save state
-  * Create a tag: *tags/emoflon_x.y.z*
-  * Create a PSF file for this tag in *org.moflon.ide.workspaceinstaller.psf*
+
 
 ## Preparing a Local Release
 
