@@ -75,3 +75,6 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
   <arguments></arguments>
 </buildCommand>
 ```
+
+### How to avoid auto-builds of large repository (=SDM) projects
+Follow the instructions for integration (=TGG) projects in the previous how-to, but replace *IntegrationBuilder* with *RepositoryBuilder*.
