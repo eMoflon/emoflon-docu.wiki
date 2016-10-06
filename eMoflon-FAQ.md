@@ -61,3 +61,17 @@ In some cases the EA addin may not be loaded. When taking a look at *Extensions 
    - http://gervarro.org/democles/integration-0.5.0/ (IMPORTANT: *Untick* Include required Software (buggy))
 1. *Finish*
 1. *Tick* your shiny new Democles-enabled platform. After closing the dialog, a full build of your workspace should be triggered.
+
+### How to avoid auto-builds of large integration (=TGG) projects
+
+(General alternative: Disable auto-build via *Project -> Build Automatically*)
+
+1. Navigate to the *.project* file of the project.
+1. Find the entry of the *IntegrationBuilder* and add/modify the *trigger* parameter as follows:
+```
+<buildCommand>
+  <name>org.moflon.ide.core.runtime.builders.IntegrationBuilder</name>
+  <triggers>clean,full,incremental</triggers>
+  <arguments></arguments>
+</buildCommand>
+```
