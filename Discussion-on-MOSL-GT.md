@@ -2,6 +2,7 @@ This page summarizes the ideas, definitions and activities around the developmen
 
 # Preamble
 MOSL-GT is a graph transformation language and stand for **MO**flon **S**yntactical **L**anguage - **G**raph **T**ransformation. It is the successor of [MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated)). It aims to be a textual language which is platform independent, open source and model-driven. The tool to develop MOSL-GT is XText.
+This wiki page has two examples. The first example is for the basics and the second example for the interresting stuff.
 
 # Examples
 
@@ -18,41 +19,41 @@ This example should show the basics.
 #class Node{
    #operation deleteNode() : void {
       this : Node
-      #invoke deleteNode(this=this)
+      #invoke deleteNode(this)
       return; //optional for void
    }
    
    #operation insertNodeAfter(newNode : Node) : void {
-      #invoke insertNodeAfter(this=this : Node, newNode=newNode)
+      #invoke insertNodeAfter(this : Node, newNode=newNode)
    }
 
    #operation insertNodeBefore(newNode : Node) : void {
-      #invoke insertNodeBefore(newNode=newNode, this=this : Node)
+      #invoke (newNode=newNode, this : Node)
    }
 }
 
 #pattern deleteNode(this : Node) {
-  -- next : Node
-  newNode : Node
+   -- next : Node
+   newNode : Node
 
-  -- this - next -> next
-  -- next - next -> newNode
+   -- this - next -> next
+   -- next - next -> newNode
 }
 
 #pattern insertNodeAfter(this : Node, newNode : Node){
-  nextNode : Node
+   nextNode : Node
 
-  -- this - next -> nextNode
-  ++ this - next -> newNode
-  ++ newNode - next -> nextNode
+   -- this - next -> nextNode
+   ++ this - next -> newNode
+   ++ newNode - next -> nextNode
 }
 
 #pattern insertNodeBefore(this : Node, newNode : Node){
-  previous : Node
+   previous : Node
 
-  -- previous - next -> this
-  ++ previous - next -> newNode
-  ++ newNode - next -> this 
+   -- previous - next -> this
+   ++ previous - next -> newNode
+   ++ newNode - next -> this 
 }
 
 ```
@@ -108,9 +109,105 @@ Can be created in same file as classes.
   objectVariable : OVType //to create a free Variable
 
   operator objectVariable - linkName -> anotherObjectVariable //to create, destroy or match a link variable
+  //operators are ++ for create, -- for destroy and ! for a NAC
 }
 ```
 
 ### How should it work
 
- 
+#### Workflow for a developer
+* A developer who wants to work with MOSL-GT creates with the SampleEcoreEditor from EMF an EcoreFile
+* The developer creates all classes with attributes and EReferences he/she needed.
+* Then he/she creates the MOSL-GT File with the reference to the EcoreFile
+* Build the MOSL-GT project
+* The developer gets a new EcoreFile with injected GT-EOperations
+
+#### Ideas, Problems and Problem Solving (FAQ Style)
+##### Ecore Files
+Problem: If a developer creates an EcoreFile in folder model of the project, how does prevent override issues and so on?
+- In MOSL-GT a new folder called "model-gen" is created whrere the enriched ecore will be created and where from the code generator will be started.
+
+#### Pattern Parameters
+Why must the pattern parmeters be assigned by the invoke
+- Reason in the Second Example
+
+
+## Second Example "LeisternsLearningBox":
+
+### Concrete Syntax
+First File
+```
+#import "platform:/resource/LearningBoxLanguage/model/LearningBoxLanguage.ecore"
+
+#package "LearningBoxLanguage"
+
+#class Box {
+  #operation addToStringRep(card : Card) : void
+  
+  #operation determineNextSize() : EInt
+
+  #operation grow() : EBoolean {
+    #if(addNewPartitionBox(this:Box)){
+      return true
+    }
+    #else {
+      this.initializeBox()
+      return false
+    }
+  }
+
+  #operation initializeBox() : EBoolean{
+    #if(buildPartitions(this:Box)){
+        return true 
+    }
+    #else {
+       return false
+    }  
+  }
+
+  #operation toString() : EString {
+    #foreach((this : Box, partition : Partition){       
+       this - containedPartition -> partition
+    }(this : Box, partition : Partition)){
+      #foreach((partition : Partition, card : Card){
+        partition - card -> Card
+      }(partition, card : Card)){
+        this.addToStringRep(card)
+      }
+    }
+    this.stringRep
+  }
+}
+
+#pattern addNewPartitionBox(this:Box){
+  firstPartitionInBox : Partition
+  lastPartitionInBox : Partition
+  ! nextPartition : Partition
+  ! previousPartition : Partition
+  ++ newPartition : Partition {
+    partitionSize := this.determineNextSize()
+  }
+  
+  this - cotainedPartition -> firstPartitionInBox
+  this - cotainedPartition -> lastPartitionInBox 
+  lastPartition - next -> nextPartition
+  firstPartition - previous -> previousPartition
+  ++ this - cotainedPartition -> newPartition
+  ++ firstPartitionInBox - next -> newPartition
+  ++ lastPartitionInBox - previous -> newPartition
+}
+
+#pattern buildPartitions(this : Box){
+      ! onePartition : Partition
+      ++ firstPartition : Partition
+      ++ lastPartition : Partition
+
+      this - containedPartition -> onePartition
+      ++ this - containedPartition -> firstPartition
+      ++ this - containedPartition -> lastPartition
+      ++ firstPartition - next -> lastPartition
+      ++ lastPartition - previous -> firstPartition
+}
+```
+
+
