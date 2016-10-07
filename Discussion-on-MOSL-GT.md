@@ -28,7 +28,7 @@ This example should show the basics.
    }
 
    #operation insertNodeBefore(newNode : Node) : void {
-      #invoke (newNode=newNode, this : Node)
+      #invoke (newNode, this : Node)
    }
 }
 
@@ -97,8 +97,8 @@ The flow will be described in the second example more specific.
 
 In the operations the pattern will be referenced by:
 ```
-#invoke patternName (patternParameter1 = variable1, ...) 
-// creating a new variable is also possible with patternParameter = variable : VariableType
+#invoke patternName (variable1, ...) 
+// creating a new variable is also possible with variable : VariableType
 ``` 
 
 
