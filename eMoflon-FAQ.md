@@ -1,6 +1,6 @@
 ### How do I solve validation problems?
 
-Of course, this highly depends on your concrete specification, but we have collected a number of typical solutions [here](Solving-Validation-Errors).
+Of course, this highly depends on your concrete specification, but we have collected a number of typical solutions [here](Howto-Solving-Validation-Errors).
 
 ### How can I export my metamodels in EA as graphics?
 
