@@ -222,6 +222,9 @@ First File
 ## Future features
 * **Generate code comments:** 
   * Use javadoc-style comment to generate comments into the generated code
+* **Additional language features**
+  * abstract opertations
+  * pure specification classes ({specification} in EA)
 * **Match set operations:** 
   * filtering:
 ```
