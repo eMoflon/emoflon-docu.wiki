@@ -222,7 +222,8 @@ First File
 ## Future features
 * **Generate code comments:** 
   * Use javadoc-style comment to generate comments into the generated code
-* **Match set operations:** filtering:
+* **Match set operations:** 
+  * filtering:
 ```
 #pattern buildPartitions(this : Box){
     #invoke (this : Box, partition : Partition){       
