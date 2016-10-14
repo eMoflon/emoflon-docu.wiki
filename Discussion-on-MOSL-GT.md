@@ -23,7 +23,7 @@ This example should show the basics.
    #operation deleteNode() : void {
       this : Node
       #invoke deleteNode(this)
-      return; //optional for void
+      #return; //optional for void
    }
    
    #operation insertNodeAfter(newNode : Node) : void {
@@ -151,7 +151,7 @@ Why must the pattern parmeters be assigned by the invoke
 ## Second Example "LeisternsLearningBox":
 
 ### Concrete Syntax
-First MGT-File
+First MGT-File : Box.mgt
 ```
 #import "platform:/resource/LearningBoxLanguage/model/LearningBoxLanguage.ecore"
 
@@ -164,20 +164,20 @@ First MGT-File
 
   #operation grow() : EBoolean {
     #if(addNewPartitionBox(this:Box)){
-      return true
+      #return true
     }
     #else {
       this.initializeBox()
-      return false
+      #return false
     }
   }
 
   #operation initializeBox() : EBoolean{
     #if(buildPartitions(this:Box)){
-        return true 
+       #return true 
     }
     #else {
-       return false
+       #return false
     }  
   }
 
@@ -194,7 +194,7 @@ First MGT-File
         this.addToStringRep(card)
       }
     }
-    this.stringRep
+    #return this.stringRep
   }
 }
 
@@ -242,6 +242,68 @@ First MGT-File
 
   ! onePartition : Partition    
 }
+```
+
+Second MGT-File: Partition.mgt
+```
+#import "platform:/resource/LearningBoxLanguage/model/LearningBoxLanguage.ecore"
+
+#using "PartititionPatterns.mgt"
+
+#package "LearningBoxLanguage"
+
+#class Partition{
+  #operation check(card : Card, guess : EString) : EBoolean{
+    #if(checkCard(card, guess)){
+      #if(penalizeCard(this:Partition, card)){
+        #return false;
+      } 
+      #else {
+        #return false;
+      }
+    }
+    #else{
+      #if(isFastCard(fastCard : FastCard, card)){
+        #if(promoteFastCard(this,card)){
+          #return true;
+        }
+        #else{
+          #return true;
+        }
+      }
+      #else{
+        #if(promoteCard(this, card)){
+          #return true;
+        }
+        #else{
+          #return true;
+        }
+      }
+    }
+  }
+
+  #operation empty() : void {
+    #for(deleteCardInPartition(this : Partition))
+  }
+
+  #operation removeCard(card : Card) : Card{
+    #invoke removeCardFromPartition(this : Partition, card)
+    #return card
+  }
+}
+```
+
+Third MGT-File : PartitionPatterns.mgt
+```
+#import "platform:/resource/LearningBoxLanguage/model/LearningBoxLanguage.ecore"
+
+#package "LearningBoxLanguage"
+
+#pattern checkCard (card : Card, guess : EString){
+ ... // normal Pattern stuff
+}
+
+... //other Patterns
 ```
 
 ## Feature requests
