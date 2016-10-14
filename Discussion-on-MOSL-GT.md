@@ -311,6 +311,12 @@ Third MGT-File : PartitionPatterns.mgt
 
 # Discussion (and wishes) for Features
 
+## Consensus
+* Namespaces:
+ * #package statements define the namespace of an MGT file (similar to #schemar in TGG files)
+ * #using FileName can be used to include the patterns of a file that is within the same #package
+ * #using fully.qualified.name.* can be used to include all patterns from a foreign #package
+
 ## Feature requests
 
 ### Syntax
