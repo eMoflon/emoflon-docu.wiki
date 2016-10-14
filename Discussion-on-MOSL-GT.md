@@ -24,17 +24,17 @@ This example should show the basics.
 
 #class Node{
    #operation deleteNode() : void {
-      this : Node
+      this : Node // rkluge: Maybe we can omit this local variable and provide an implicit 'this' (as in Java/C++/...)? Actually, this is not a local (and therefore initially unbound) variable - it is *always* bound.
       #invoke deleteNode(this)
-      #return //optional for void
+      #return // rkluge: Originally I thought that we could leave this out, but sometimes we may skip out of the control flow of a void-returning function.
    }
    
    #operation insertNodeAfter(newNode : Node) : void {
-      #invoke insertNodeAfter(this : Node, newNode=newNode)
+      #invoke insertNodeAfter(this : Node, newNode=newNode) //rkluge: Should we really allow to mix this?
    }
 
    #operation insertNodeBefore(newNode : Node) : void {
-      #invoke (newNode, this : Node)
+      #invoke (newNode, this) // rkluge: this is bound!
    }
 }
 
