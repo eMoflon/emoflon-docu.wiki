@@ -316,6 +316,9 @@ Third MGT-File : PartitionPatterns.mgt
  * #package statements define the namespace of an MGT file (similar to #schemar in TGG files)
  * #using FileName can be used to include the patterns of a file that is within the same #package
  * #using fully.qualified.name.* can be used to include all patterns from a foreign #package
+* Pattern invocation vs. operation invocation
+ * pattern invocation always appears without a dot (if (myPattern(x))
+ * operation invocation always appears with object variable (e.g., if(this.operation(x)))
 
 ## Feature requests
 
