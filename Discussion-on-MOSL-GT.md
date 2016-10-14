@@ -327,8 +327,9 @@ Third MGT-File : PartitionPatterns.mgt
 ### Generate code comments: 
   * Use javadoc-style comment to generate comments into the generated code
 
-### Additional language features:
+### Additional important(!) language features:
   * abstract opertations
+  * casting/rebinding -> this : SpecialNode or card : FastCard (see handbook)
   * pure specification classes ({specification} in EA)
 
 ### Match set operations: 
