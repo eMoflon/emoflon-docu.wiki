@@ -4,6 +4,9 @@ This page summarizes the ideas, definitions and activities around the developmen
 MOSL-GT is a graph transformation language and stand for **MO**flon **S**yntactical **L**anguage - **G**raph **T**ransformation. It is the successor of [MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated)). It aims to be a textual language which is platform independent, open source and model-driven. The tool to develop MOSL-GT is XText.
 This wiki page has two examples. The first example is for the basics and the second example for the interresting stuff.
 
+## File extension
+The Extension is .mgt this stands for **M**oflon **G**raph **T**ransformation. In this context the file can be called the "MGT-File".
+
 # Examples
 
 ## First Example "DoubleLinkList":
@@ -33,27 +36,40 @@ This example should show the basics.
 }
 
 #pattern deleteNode(this : Node) {
-   -- next : Node
-   newNode : Node
+   this : Node {
+      -- - next -> next
+      ++ - next -> newNode
+   }
 
-   -- this - next -> next
-   -- next - next -> newNode
+   -- next : Node {
+      -- - next -> newNode
+   }
+
+   newNode : Node
 }
 
 #pattern insertNodeAfter(this : Node, newNode : Node){
-   nextNode : Node
+   this : Node {
+      -- - next-> nextNode
+      ++ - next-> newNode
+   }
 
-   -- this - next -> nextNode
-   ++ this - next -> newNode
-   ++ newNode - next -> nextNode
+   newNode : Node {
+      ++ - next -> nextNode
+   }
+
+   nextNode : Node
 }
 
 #pattern insertNodeBefore(this : Node, newNode : Node){
-   previous : Node
+   previous : Node{
+      -- - next -> this
+      ++ - next -> newNode
+   }
 
-   -- previous - next -> this
-   ++ previous - next -> newNode
-   ++ newNode - next -> this 
+   newNode : Node {
+      ++ - next -> this
+   } 
 }
 
 ```
@@ -135,7 +151,7 @@ Why must the pattern parmeters be assigned by the invoke
 ## Second Example "LeisternsLearningBox":
 
 ### Concrete Syntax
-First File
+First MGT-File
 ```
 #import "platform:/resource/LearningBoxLanguage/model/LearningBoxLanguage.ecore"
 
@@ -169,8 +185,11 @@ First File
     #foreach((this : Box, partition : Partition){       
        this - containedPartition -> partition
     }(this : Box, partition : Partition)){
-      #foreach((partition : Partition, card : Card){
-        partition - card -> Card
+      #foreach(
+        (partition : Partition, card : Card){
+           partition : Partition{
+             - card -> Card
+           }
       }(partition, card : Card)){
         this.addToStringRep(card)
       }
@@ -180,33 +199,48 @@ First File
 }
 
 #pattern addNewPartitionBox(this:Box){
-  firstPartitionInBox : Partition
-  lastPartitionInBox : Partition
+  this : Box {
+    - containedPartition -> firstPartitionInBox
+    - containedPartition -> lastPartitionInBox
+    ++ - containedPartition -> newPartition
+
+  }
+
+  firstPartitionInBox : Partition{
+    - previous -> previousPartition
+    ++ - next -> newPartition
+  }
+
+  lastPartitionInBox : Partition{
+    - next -> nextPartition
+    ++ - previous -> newPartition
+  }
+
   ! nextPartition : Partition
+
   ! previousPartition : Partition
+
   ++ newPartition : Partition {
     partitionSize := this.determineNextSize()
   }
-  
-  this - cotainedPartition -> firstPartitionInBox
-  this - cotainedPartition -> lastPartitionInBox 
-  lastPartition - next -> nextPartition
-  firstPartition - previous -> previousPartition
-  ++ this - cotainedPartition -> newPartition
-  ++ firstPartitionInBox - next -> newPartition
-  ++ lastPartitionInBox - previous -> newPartition
 }
 
 #pattern buildPartitions(this : Box){
-      ! onePartition : Partition
-      ++ firstPartition : Partition
-      ++ lastPartition : Partition
+  this : Box {
+    - containedPartition -> onePartition
+    ++ - containedPartition -> firstPartition
+    ++ - containedPartition -> lastPartition
+  }
 
-      this - containedPartition -> onePartition
-      ++ this - containedPartition -> firstPartition
-      ++ this - containedPartition -> lastPartition
-      ++ firstPartition - next -> lastPartition
-      ++ lastPartition - previous -> firstPartition
+  ++ firstPartition : Partition{
+    ++ - next -> lastPartition
+  }
+
+  ++ lastPartition : Partition{
+    ++ - previous -> firstPartition
+  }  
+
+  ! onePartition : Partition    
 }
 ```
 
