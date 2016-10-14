@@ -1,11 +1,14 @@
 This page summarizes the ideas, definitions and activities around the development of MOSL-GT.
 
 # Preamble
-MOSL-GT is a graph transformation language and stand for **MO**flon **S**yntactical **L**anguage - **G**raph **T**ransformation. It is the successor of [MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated)). It aims to be a textual language which is platform independent, open source and model-driven. The tool to develop MOSL-GT is XText.
-This wiki page has two examples. The first example is for the basics and the second example for the interresting stuff.
+MOSL-GT (**MO**flon **S**pecification **L**anguage - **G**raph **T**ransformation) is a textual, platform-independent, open source and model-driven specification language for working with programmed graph transformation.
+It is the successor of [MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated)). 
+MOSL-GT is developed with XText.
+This wiki page serves as room for discussions and for working on concrete minimal examples.
 
 ## File extension
-The Extension is .mgt this stands for **M**oflon **G**raph **T**ransformation. In this context the file can be called the "MGT-File".
+The file extension is .mgt this stands for **M**oflon **G**raph **T**ransformation.
+In this context the file is called the "MGT-File".
 
 # Examples
 
