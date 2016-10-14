@@ -329,6 +329,7 @@ Third MGT-File : PartitionPatterns.mgt
 
 ### Additional important(!) language features:
   * abstract opertations
+  * binding expressions: ```x = this.foo()```
   * casting/rebinding -> this : SpecialNode or card : FastCard (see handbook)
   * pure specification classes ({specification} in EA)
 
