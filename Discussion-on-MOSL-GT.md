@@ -23,7 +23,7 @@ This example should show the basics.
    #operation deleteNode() : void {
       this : Node
       #invoke deleteNode(this)
-      #return; //optional for void
+      #return //optional for void
    }
    
    #operation insertNodeAfter(newNode : Node) : void {
@@ -256,27 +256,27 @@ Second MGT-File: Partition.mgt
   #operation check(card : Card, guess : EString) : EBoolean{
     #if(checkCard(card, guess)){
       #if(penalizeCard(this:Partition, card)){
-        #return false;
+        #return false
       } 
       #else {
-        #return false;
+        #return false
       }
     }
     #else{
       #if(isFastCard(fastCard : FastCard, card)){
         #if(promoteFastCard(this,card)){
-          #return true;
+          #return true
         }
         #else{
-          #return true;
+          #return true
         }
       }
       #else{
         #if(promoteCard(this, card)){
-          #return true;
+          #return true
         }
         #else{
-          #return true;
+          #return true
         }
       }
     }
