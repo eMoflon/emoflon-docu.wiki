@@ -321,8 +321,8 @@ Third MGT-File : PartitionPatterns.mgt
 
 ### Syntax
 * Keep syntax minimal
-  * no return void
-  * implicit this?
+  * implicit this
+  * no semi-colons
 * Allow for commenting
   * // single-line comment
   * /* multi-line comment */
