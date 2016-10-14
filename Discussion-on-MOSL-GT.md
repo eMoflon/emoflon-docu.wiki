@@ -166,7 +166,7 @@ First MGT-File : Box.mgt
   #operation determineNextSize() : EInt
 
   #operation grow() : EBoolean {
-    #if(addNewPartitionBox(this:Box)){
+    #if(addNewPartitionBox(this)){
       #return true
     }
     #else {
@@ -176,7 +176,7 @@ First MGT-File : Box.mgt
   }
 
   #operation initializeBox() : EBoolean{
-    #if(buildPartitions(this:Box)){
+    #if(buildPartitions(this)){
        #return true 
     }
     #else {
@@ -185,9 +185,9 @@ First MGT-File : Box.mgt
   }
 
   #operation toString() : EString {
-    #foreach((this : Box, partition : Partition){       
-       this - containedPartition -> partition
-    }(this : Box, partition : Partition)){
+    #foreach((box : Box, partition : Partition){       
+       box - containedPartition -> partition
+    }(this, partition : Partition)){
       #foreach(
         (partition : Partition, card : Card){
            partition : Partition{
@@ -335,6 +335,8 @@ Third MGT-File : PartitionPatterns.mgt
 
 ### Additional important(!) language features:
   * abstract opertations
+  * complex attribute constraints
+  * complex negative application conditions ```#neg (b:Box){b-partitions->p1; p1-next->p2}(this)```
   * binding expressions: ```x = this.foo()```
   * casting/rebinding -> this : SpecialNode or card : FastCard (see handbook)
   * pure specification classes ({specification} in EA)
