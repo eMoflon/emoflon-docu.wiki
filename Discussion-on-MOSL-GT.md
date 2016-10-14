@@ -283,7 +283,7 @@ Second MGT-File: Partition.mgt
   }
 
   #operation empty() : void {
-    #for(deleteCardInPartition(this : Partition))
+    #foreach(deleteCardInPartition(this : Partition))
   }
 
   #operation removeCard(card : Card) : Card{
@@ -306,7 +306,11 @@ Third MGT-File : PartitionPatterns.mgt
 ... //other Patterns
 ```
 
+# Discussion (and wishes) for Features
+
 ## Feature requests
+
+### Syntax
 * Keep syntax minimal
   * no return void
   * implicit this?
@@ -316,12 +320,15 @@ Third MGT-File : PartitionPatterns.mgt
   * /** javadoc-style comment */
 
 ## Future features
-* **Generate code comments:** 
+
+### Generate code comments: 
   * Use javadoc-style comment to generate comments into the generated code
-* **Additional language features**
+
+### Additional language features:
   * abstract opertations
   * pure specification classes ({specification} in EA)
-* **Match set operations:** 
+
+### Match set operations: 
   * filtering:
 ```
 #pattern buildPartitions(this : Box){
