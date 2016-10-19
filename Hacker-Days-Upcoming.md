@@ -5,11 +5,3 @@
 ***
 
 
-## Tasks
-## Postponed from Hacker Days in April 2016
- * Test and document importer
-   * Importer: The importer blocks the UI #581
-   * Importer: Add shortcut Alt+Shift+E,M #580 
- * Handbook on Overleaf with live links from the website? eMoflon-Handbook
-#695 (Experimental)
- * STG Highlighting: https://github.com/eMoflon/emoflon/issues/687
