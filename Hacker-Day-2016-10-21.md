@@ -13,7 +13,7 @@ Thus, documentation and stabilization tasks/issues should have priority
  * **RK** Various handbook tasks
  * **SEZ** Allow zero correspondence types in MOSL-TGG #113
  * **SEZ** Align attribute constraints left in TGG Viz? #115
- * **SEZ** some work for MOSL-GT
+ * **SEZ** some work for [MOSL-GT](Discussion-on-MOSL-GT)
 
 
 ## Postponed from Hacker Days in April 2016
