@@ -12,6 +12,7 @@
 * [May 2015](Hacker-Days-2015-05)
 * [July 2015](Hacker-Days-2015-07)
 * [April 2016](Hacker-Days-2016-04)
+* [October 2016](Hacker-Day-2016-10-21)
 * [Upcoming](Hacker-Days-Upcoming)
 
 ### Tutorials and Instructions
