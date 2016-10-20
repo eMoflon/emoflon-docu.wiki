@@ -25,7 +25,6 @@
 
 ### Current Development Activities
 
-* [Discussion: MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated))
 * [Discussion: MOSL-GT (removes MOSL-SDM)](Discussion-on-MOSL-GT)
 * [Discussion: Release Process](Discussion-on-Release-Process)
 * [Discussion: Modularization](Discussion-on-Modularization)
