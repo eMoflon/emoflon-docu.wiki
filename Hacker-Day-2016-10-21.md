@@ -18,3 +18,4 @@ Thus, documentation and stabilization tasks/issues should have priority
 
 ## Done
  * **ALL** Discuss working flow and conversation for GitHub to avoid errors for countinous integration. [Protocol](https://www.dropbox.com/s/6vy07dgs04yukhf/protocol-git.pdf?dl=0)
+ * **RK** Add AttrCondDefLibrary.tgg to standard .gitignores #121
