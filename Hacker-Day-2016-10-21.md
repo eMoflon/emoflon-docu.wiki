@@ -15,6 +15,8 @@ Thus, documentation and stabilization tasks/issues should have priority
  * **SEZ** Align attribute constraints left in TGG Viz? #115
  * **SEZ** some work for [MOSL-GT](Discussion-on-MOSL-GT)
 
+## Done
+ * **ALL** Discuss working flow and conversation for GitHub to avoid errors for countinous integration. [Protocol](https://www.dropbox.com/s/6vy07dgs04yukhf/protocol-git.pdf?dl=0)
 
 ## Postponed from Hacker Days in April 2016
  * Test and document importer
