@@ -9,7 +9,6 @@ Thus, documentation and stabilization tasks/issues should have priority
 
 ## Planned
  * **ALL** Discuss working flow and conversation for GitHub to avoid errors for countinous integration 
- * **RK** Revisit reachability analysis
  * **RK** Various handbook tasks
  * **RK/EL** Integrate reachability analysis into build process #120
  * **SEZ** Allow zero correspondence types in MOSL-TGG #113
