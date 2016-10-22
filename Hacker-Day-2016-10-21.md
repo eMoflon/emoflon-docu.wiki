@@ -27,3 +27,4 @@ Thus, documentation and stabilization tasks/issues should have priority
  * **EL** Allow zero correspondence types in MOSL-TGG #113
  * **EL** Add subsection to handbook concerning consistency checking using TGGs
  * **LF** Add menu entry to reset the Git repository of a project completely #93
+ * **LK** Add tests to increase test coverage for synchronization using TGGs
