@@ -14,11 +14,15 @@ Thus, documentation and stabilization tasks/issues should have priority
  * **ALL** Discuss working flow and conversation for GitHub to avoid errors for countinous integration 
  * **RK** Various handbook tasks
  * **RK/EL** Integrate reachability analysis into build process #120
- * **SEZ** Allow zero correspondence types in MOSL-TGG #113
+ * **EL** Allow zero correspondence types in MOSL-TGG #113
  * **SEZ** Align attribute constraints left in TGG Viz? #115
  * **SEZ** some work for [MOSL-GT](Discussion-on-MOSL-GT)
 
 ## Done
  * **ALL** Discuss working flow and conversation for GitHub to avoid errors for countinous integration. [Protocol](https://www.dropbox.com/s/6vy07dgs04yukhf/protocol-git.pdf?dl=0)
  * **RK** Add AttrCondDefLibrary.tgg to standard .gitignores #121
+ * Handbook
+  * Document no-auto behavior #99
  * **SEZ** Added a framework for better scoping in XText
+ * **EL** Allow zero correspondence types in MOSL-TGG #113
+ * **LF** Add menu entry to reset the Git repository of a project completely #93
