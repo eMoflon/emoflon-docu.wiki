@@ -10,8 +10,7 @@ I will use may abbreviated name (rkluge) and a fictious issue with number 934 (w
 1. Create a new *topic branch* to work on issue #934. Please always insert your name into the branch name (```git checkout -b rkluge-issue934```; in Eclipse: Team->Switch to...->New branch)
 1. Perform your changes
  * You may save your changes by pushing your topic branch (```git push -u origin```, in Eclipse: Team->Push Branch rkluge-issue934)
-1. As soon as you are happy with your changes (e.g., by testing them), you may begin to merge your results into the *master* branch.
-1. Merge the current state of *master* into your branch:
+1. As soon as you are happy with your changes (e.g., by testing them), you may begin to merge your results into the *master* branch. Merge the current state of *master* into your branch:
  * Commit all your changes to *rkluge-issue934*
  * Update master as above: Switch to *master*, fetch from *origin*, merge *origin/master* into *master*
  * Switch back to *rkluge-iss934*, and merge *master* (or *origin/master* if you like) into your branch.
