@@ -9,7 +9,18 @@ I will use may abbreviated name (rkluge) and a fictious issue with number 934 (w
 1. (If necessary), merge the changes into your local *master* (```git merge origin/master```, in Eclipse: Team->Merge...->origin/master)
 1. Create a new *topic branch* to work on issue #934. Please always insert your name into the branch name (```git checkout -b rkluge-issue934```; in Eclipse: Team->Switch to...->New branch)
 1. Perform your changes
- * You may save 
+ * You may save your changes by pushing your topic branch (```git push -u origin```, in Eclipse: Team->Push Branch rkluge-issue934)
+1. As soon as you are happy with your changes (e.g., by testing them), you may begin to merge your results into the *master* branch.
+1. Merge the current state of *master* into your branch:
+ * Commit all your changes to *rkluge-issue934*
+ * Update master as above: Switch to *master*, fetch from *origin*, merge *origin/master* into *master*
+ * Switch back to *rkluge-iss934*, and merge *master* (or *origin/master* if you like) into your branch.
+ * Make sure that everything is still fine (compilation errors, unit tests,...).
+1. Merge your branch into *master*
+ * [Optional] You may use the very convenient Pull Request feature of Github: https://github.com/eMoflon/emoflon-tool/pulls
+ * [Otherwise] Just merge *rkluge-issue934* into *master*
+ * Make **really** sure that everything is still fine (compilation errors, unit tests,...).
+1. Push *master* to *origin*
 
 ## Handling long paths in Windows
 
