@@ -78,11 +78,17 @@ All conditions for *Beta* apply - additionally:
 1. Create a local update site (see above)
 1. Perform all necessary steps to meet the release guidelines
 1. Prepare the update-site for uploading
-1. Structure:
- * emoflon_[VERSION_NUMBER] (VERSION_NUMBER = X.Y.Z, see [Versioning Guidelines](https://github.com/eMoflon/emoflon/wiki/Versioning-Guidelines-eMoflon))
-    * handbook/part{0,...,6}.pdf
+ * Structure: emoflon_[VERSION_NUMBER] (VERSION_NUMBER = X.Y.Z, see [Versioning Guidelines](https://github.com/eMoflon/emoflon/wiki/Versioning-Guidelines-eMoflon))
+    * handbook/eMoflonHandbook_[VERSION_NUMBER].pdf
     * update-site2
     * version.txt (contains the string emoflon_[VERSION_NUMBER])
-1. Upload this folder to the server
-1. Copy the folder (on the server) and name it **beta** or **release**
-1. Try to update your production Eclipse instance with the uploaded beta. Maybe you need to clear the Eclipse cache before.
+1. Sign the ready-to-upload version 
+ * ...using the script *P/org.moflon.deployment.signing/eMoflon-Deployment_signer.bat*
+ * The required keystore file is available in \\FS1\intern\...\eMoflon\signing.
+1. Add the new version of eMoflon to https://github.com/eMoflon/eMoflon.github.io -> eclipse-plugin
+ * Always create a folder named emoflon_[VERSION_NUMBER]
+ * Additionally, copy this folder and set its name to **beta** or **release** (depending on the release type).
+1. Create a new release at GitHub (https://github.com/eMoflon/emoflon-tool/releases/)
+ * Re-use the structure of the previous releases
+ * BUT be aware of the different handbook name.
+1. Update your production Eclipse instance with the uploaded beta. Maybe you need to clear the Eclipse cache before.
