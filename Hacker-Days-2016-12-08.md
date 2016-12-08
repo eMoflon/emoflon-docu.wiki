@@ -19,3 +19,6 @@
    * immigrate ILP solving to Gurobi API (necessary for Mac OS)
    * investigate recently implemented attribute constraints metmaodel in TGGs
    * implement search plan for attribute constraints
+
+**LF**
+ * Finish CSP Editormodel to Internal model 
