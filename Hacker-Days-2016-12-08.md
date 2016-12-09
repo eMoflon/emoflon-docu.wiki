@@ -5,13 +5,13 @@
    * Integrate reachability analysis into build process #120
  * Create tentative build process for MOSL-GT
  * **DONE** Polish handbook to be able to create the handbook as a single file 
- * Fix handbook problems reported by LK
  * **DONE** Restrict eMoflon property page to only eMoflon problem markers #42
  * **DONE** Work on CSP features: Extend default library? 
     * Only first(?) CSP constraint gets validated in MocaToMoflon bug eMoflon-SDM #54 
     * Wrong generated constraint template for SDM-CSPs #53
  * **DONE** Add signing to documented eMoflon build process #136
  * **DONE** Minimize dependencies in Manifest.MF #67
+ * **DONE** Add facility for dumping control flow structure #161
 
 **EL**
  * Work on reachability analysis (cf. RK)
