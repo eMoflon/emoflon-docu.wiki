@@ -1,3 +1,10 @@
+## Participants
+ * Roland Kluge **RK**
+ * Sascha Edwin Zander **SEZ**
+ * Erhan Leblebici **EL**
+ * Lars Fritsche **LF**
+ * Lars Kliegel **LK**
+
 ## Planned tasks
 
 **RK**:
@@ -22,3 +29,8 @@
 
 **LF**
  * Finish CSP Editormodel to Internal model 
+
+**SEZ**
+ * fixed Issue #142
+ * fixed problems in the GT Codeadapter
+ * created new Rules for the GT Codeadapter
