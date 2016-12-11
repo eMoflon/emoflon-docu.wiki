@@ -29,6 +29,7 @@
 
 **LF**
  * Finish CSP Editormodel to Internal model 
+ * Implemented first draft for CSP solving within eMofloon - ibex
 
 **SEZ**
  * fixed Issue #142
