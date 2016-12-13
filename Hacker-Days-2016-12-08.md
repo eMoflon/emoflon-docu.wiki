@@ -20,6 +20,7 @@
  * **DONE** Minimize dependencies in Manifest.MF #67
  * **DONE** Add facility for dumping control flow structure #161
  * **DONE** Setup continuous integration for emoflon-docu (see https://github.com/eMoflon/emoflon-docu)
+
 **EL**
  * Work on reachability analysis (cf. RK)
  * Work on eMoflon.ibex
