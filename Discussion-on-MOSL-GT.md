@@ -1,6 +1,4 @@
 This page summarizes the ideas, definitions and activities around the development of MOSL-GT.
-
-# Preamble
 MOSL-GT (**MO**flon **S**pecification **L**anguage - **G**raph **T**ransformation) is a textual, platform-independent, open source and model-driven specification language for working with programmed graph transformation.
 It is the successor of [MOSL-SDM](Discussion-on-MOSL-SDM-(deprecated)). 
 MOSL-GT is developed with XText.
@@ -359,3 +357,11 @@ Third MGT-File : PartitionPatterns.mgt
       #where this.myMethod(partition) > 5
 }
 ```
+
+## Development notes on the new build process
+
+* Compared to the SDM-based build process, we have to modify *(2) Validate metamodel* in the *MoflonCodeGenerator* class
+* The invoked *DemoclesValidationTask* class attaches to each EOperation that has a root Activity an adapter with extension *.cf* (for the control flow).
+* Our task is now to extract the control flow from our *mgt* files instead of validating an SD.
+* During the code generation phase (*(6) Generate code* in MoflonCodeGenerator), the *DemoclesClassGeneratorAdapter* is invoked for translating the control flow and pattern matching code into Java code.
+* We still have to find out, how exactly the different types of patterns are constructed.
