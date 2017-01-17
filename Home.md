@@ -4,6 +4,7 @@
 
 * [eMoflon FAQ](eMoflon-FAQ)
 * [Howto: Solving Validation Errors](Howto-Solving-Validation-Errors)
+* [Troubleshooting](Troubleshooting(Users))
 
 ## eMoflon Developer Resources
 
