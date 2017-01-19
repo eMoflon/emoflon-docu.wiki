@@ -8,6 +8,7 @@ The following subsections describe the minimal steps that are required for build
 * **Dev workspace:** Ensure that you have a complete (*Modules All*), error-free developer workspace
  * Is autobuild enabled (Project -> Build automatically)? Otherwise, your code might not compile
  * Have all EAP files been exported since their last change?
+ * If you encounter any errors after autobuilding, simply try to select all those projects and manually rebuild them.
 * **Update target definition:**
  * This ensures that you have the latest bugfixes/updates of Democles
  * *Windows -> Preferences -> Plug-In Development/Target Platform*; Tick *moflon*; *Edit*; *Update*
