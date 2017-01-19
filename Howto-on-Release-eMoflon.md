@@ -1,62 +1,44 @@
-This page describes how to deploy eMoflon locally and how to prepare a new update-site of eMoflon (from a technical viewpoint).
+This page outlines the steps for releasing eMoflon.
 
 ## Release Guidelines for eMoflon
 
-The following subsections describe the minimal steps that are required for building a public beta or stable release.
+The following subsections describe the minimal steps that are required for building an eMoflon release.
 
-### Beta release
-* Install current (or appropriate) version of eMoflon
-* Create a fresh/empty workspace
-* Checkout eMoflon (all modules, incl. MOSL)
-* Update target definition:
+* **Setup:** Ensure that you have the current version of eMoflon installed
+* **Dev workspace:** Ensure that you have a complete (*Modules All*), error-free developer workspace
+ * Is autobuild enabled (Project -> Build automatically)? Otherwise, your code might not compile
+ * Have all EAP files been exported since their last change?
+* **Update target definition:**
+ * This ensures that you have the latest bugfixes/updates of Democles
  * *Windows -> Preferences -> Plug-In Development/Target Platform*; Tick *moflon*; *Edit*; *Update*
-* Eclipse plugin
- * [All tests green](Howto-on-eMoflon-Testsuites)
- * Test bootstrapping:
-  * Deploy from autotest Developer Workspace
-* EA addin (only if changed)
- * Build addin in Visual Studio
- * Install (fresh/upgrade)
- * Open Ecore / SDM / TGG diagrams
-* Create tag via https://github.com/eMoflon/emoflon-tool/releases/
- * Tag name: emoflon_x.y.z
- * Name: eMoflon x.y.z
-
-### Stable release
-All conditions for *Beta* apply - additionally:
-* Handbook
-  * Spellchecking
-  * High-level sanity check (scroll through all parts)
-  * Checkout all solution projects and make sure that they build
-* Eclipse plugin
-  * Code Review
-    * Check for critical warnings (deprecation etc.) and get rid of easy-to-solve warnings (as good as possible)
-    * Check Manifest.MF files: (i) no import package declarations, (ii) no explicit version numbers to eMoflon dependencies
-  * Execute the tests for *Eclipse Mars* (in addition to *Eclipse Neon*)
-    * This should reveal whether certain dependencies (esp. to EMF are set to too high values)
-  * Test all menu entries
-    * Visualization (SDM, TGG, Ecore)
-    * Validation (with EA running and with EA closed)
-    * Build / Build dirty only
-    * Reconfigure logging
-    * Install workspace
-* EA addin
-  * *General:* Open and inspect all dialogs and diagrams at least once
-    * Object variable dialog (all tabs)
-    * CSP dialog
-    * TGG CSP dialog
-    * eMoflon panel (all tabs, all buttons working?)
-    * ...
-  * Ecore
-    * Incremental meta-model construction
-    * Renaming of attributes etc.
-  * SDM
-    * esp. Object-variable dialog: nested attribute constraints
-  * TGG
-    * esp. Rule refinement
+* **Update Version Numbers:** Make sure to update all version numbers in all *feature.xml* files and in *site.xml*
+ * There should *not* be a release with the new version number here: https://github.com/eMoflon/emoflon-tool/releases/
+* **Create update site:** In the eMoflon menu, select *Deploy eMoflon...*
+* **Signing:** Sign the created update site
+ * You will need the confidential eMoflon keystore (located on the network share under .../Projects/eMoflon/signing)
+ * 
+* **Install new eMoflon in Test Eclipse:** Take another (ideally fresh) Eclipse and install the just-signed eMoflon.
+* **Install eMoflon EA add-in** (only if changed!)
+* **Run tests:** Use the Test Eclipse to execute all test workspace
+ * A sample script can be found in the developer workspace: */org.moflon.doc.workspace.configuration/autoTestRunner/eMoflonTestRunner.sample.ps1*. Note that you have to adjust the branch of the developer workspace to checkout. The branch name is appended via '@' to the name of the workspace.
+ * See also: [All tests green](Howto-on-eMoflon-Testsuites)
+ * Test bootstrapping: Try to deploy eMoflon from the developer workspace that was created during 
+* **Update handbook:** 
+ * You may either re-use the current handbook (*https://github.com/eMoflon/eMoflon.github.io/tree/master/eclipse-plugin/beta/handbook*)...
+ * ... or you may re-build the handbook by fetching *https://github.com/eMoflon/emoflon-docu/tree/master/Handbook* and compiling the LaTeX file *https://github.com/eMoflon/emoflon-docu/blob/master/Handbook/org.moflon.doc.handbook/src/eMoflonHandbook_mainFile.tex*
+* **Publish update site:**
+ * Checkout the repository *https://github.com/eMoflon/eMoflon.github.io*
+ * Create a new subfolder *emoflon_x.y.z* in *https://github.com/eMoflon/eMoflon.github.io/tree/master/eclipse-plugin*
+ * Replace the contents of folder *eclipse_plugin/beta* with the contents of *emoflon_x.y.z*
+* **Tag the release:** 
+ * Create tag via https://github.com/eMoflon/emoflon-tool/releases/
+    * Tag name: emoflon_x.y.z
+    * Release name: eMoflon x.y.z
+    * Use the text of the previous release as template and update all URLs carefully
+ * In the same way, create a tag of the handbook via https://github.com/eMoflon/emoflon-docu/releases
 
 
-## Preparing a Local Release
+## **OUTDATED!** Preparing a Local Release
 
 1. Switch to the eMoflon target definition (*Workspace -> Preferences -> Plug-in Development/Target Platform -> Tick moflon*)
 1. Make sure your workspace is error-free
@@ -65,7 +47,7 @@ All conditions for *Beta* apply - additionally:
 1. Choose an **appropriate target directory** and press **OK**
 1. Wait until the background process terminates. Watch the eMoflon Console for error messages.
 
-## Preparing a Public Beta/Stable Release Update site
+## **OUTDATED!** Preparing a Public Beta/Stable Release Update site
 1. Update version numbers in
  * Eclipse projects (Version numbers have three segments, e.g, 2.10.0)
     * *org.moflon.ide.feature/feature.xml*, 
