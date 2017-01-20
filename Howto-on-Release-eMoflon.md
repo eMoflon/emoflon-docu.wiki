@@ -12,7 +12,8 @@ The following subsections describe the minimal steps that are required for build
 * **Update target definition:**
  * This ensures that you have the latest bugfixes/updates of Democles
  * *Windows -> Preferences -> Plug-In Development/Target Platform*; Tick *moflon*; *Edit*; *Update*
-* **Update changelog:** Note down the date of this release in the file *org.moflon.deployment.updatesite/changelog.txt*
+* **Update changelog:** 
+ * Note down the date of this release in the file *org.moflon.deployment.updatesite/changelog.txt*
  * You can find out what has changed since the last release, by going to https://github.com/eMoflon/emoflon-tool/issues and searching for *closed:>DATE_OF_LAST_RELEASE* (e.g., closed:>2016-12-29 for eMoflon 2.25.0)
 * **Update Version Numbers:** Make sure to update all version numbers in all *feature.xml* files and in *site.xml*
  * There should *not* be a release with the new version number here: https://github.com/eMoflon/emoflon-tool/releases/
