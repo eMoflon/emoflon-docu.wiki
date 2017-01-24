@@ -41,6 +41,10 @@ The following subsections describe the minimal steps that are required for build
  * In the same way, create a tag of the handbook via https://github.com/eMoflon/emoflon-docu/releases
 * **Post to Google group:**
  * Announce the new release on our Google group: https://groups.google.com/forum/#!forum/emoflon
+* **Update version number on Eclipse Marketplace:**
+ * Visit https://marketplace.eclipse.org/content/emoflon/edit
+ * Update the *Version Number*
+ * Push *Save*
 
 
 ## **OUTDATED!** Preparing a Local Release
