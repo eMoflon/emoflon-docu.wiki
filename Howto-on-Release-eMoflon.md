@@ -1,9 +1,5 @@
 This page outlines the steps for releasing eMoflon.
 
-## Release Guidelines for eMoflon
-
-The following subsections describe the minimal steps that are required for building an eMoflon release.
-
 * **Setup:** Ensure that you have the current version of eMoflon installed
 * **Dev workspace:** Ensure that you have a complete (*Modules All*), error-free developer workspace
  * Is autobuild enabled (Project -> Build automatically)? Otherwise, your code might not compile
