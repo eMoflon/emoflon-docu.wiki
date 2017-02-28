@@ -15,6 +15,7 @@
 * [April 2016](Hacker-Days-2016-04)
 * [October 2016](Hacker-Day-2016-10-21)
 * [December 2016](Hacker-Days-2016-12-08)
+* [December 2017](Hacker-Days-2017-03)
 * [Upcoming](Hacker-Days-Upcoming)
 
 ### Tutorials and Instructions
