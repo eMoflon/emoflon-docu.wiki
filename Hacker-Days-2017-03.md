@@ -10,3 +10,17 @@
   * Clean solution for hacked removal of depedency from *org.moflon.ide.ui* to Democles validation
   * **[Done]** Report missing validation methods to GV (cf. https://github.com/eMoflon/emoflon-examples/blob/master/democles/SimpleGraphLanguage/src/SimpleGraphLanguage/SimpleGraphInterpreterTest.java#L273)
   * **[Done]** Check whether the current interpreter (0.5.0) is really able to handle NACs properly
+
+## Lessons learnt discussion on using TGGs for developing MOSL-GT
+ * 20-30 TGG rules covered 40% of the SDM language
+ * Build time was 5-6min
+   * The build time increased dramatically after adding 2-3 dependencies to Democles models (pattern specification,...), which reside inside a bundle.
+   * This was the major problem!
+ * Refinement hierarchy was 4-6 levels, 70% of TGG rules were *abstract*
+ * Obscure behavior: /gen folder is filled step by step, then (shortly before 100%) emptied, then a runtime error is thrown.
+ * **Ideas:**
+   * In *ResourceFillingMocaToMoflonTransformation*, a distinction is made between *exported* and *non-exported*. How does this work?
+   * Maybe a problem due to a mismatch of the NS-URIs?
+   * Properly set *additional dependencies*?
+   * Avoid several nested Eclipse instance.
+ *
