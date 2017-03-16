@@ -3,6 +3,7 @@
 * **RK**
   * Get reachability analysis to work... (https://github.com/eMoflon/emoflon-tool/issues/120)
      * Reachability: Consider local variables as well? (https://github.com/eMoflon/emoflon-tool/issues/210)
+     * Allow to disable the reachability analysis
   * Support Sascha with MOSL-GT
      * **[Done]** Code review
      * Set up basic structure for EA-to-MOSL-GT trafo
