@@ -14,10 +14,11 @@
 
 * **EL**
 
-* Test maintenance
-* Efficiency improvements on consistency checking with TGGs
-* Foundational work for incremental consistency checking
-* First experiments with TGGs operating on the pattern mathcer Democles
+   * Test maintenance
+   * Efficiency improvements on consistency checking with TGGs
+   * Foundational work for incremental consistency checking
+   * First experiments with TGGs operating on the pattern mathcer Democles 
+
 ## Lessons learnt discussion on using TGGs for developing MOSL-GT
  * 20-30 TGG rules covered 40% of the SDM language
  * Build time was 5-6min
