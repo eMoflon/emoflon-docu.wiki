@@ -28,6 +28,10 @@
 
 * **SZ**
    * Work on minimal working example for MOSL-GT (support for black-only patterns)
+        * Added ExpressionBuilder and LinkVariableBuilder
+        * Setup the Register for patterns
+        * Switched the execution Position for the Codetransformer
+   * Fixed issue [215](https://github.com/eMoflon/emoflon-tool/issues/215)
 
 ## Lessons learnt discussion on using TGGs for developing MOSL-GT
  * 20-30 TGG rules covered 40% of the SDM language
