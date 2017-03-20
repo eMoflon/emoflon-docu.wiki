@@ -25,6 +25,9 @@
         * Fixed all test workspaces
    * Implemented marked patterns for ibex to check if elements have already been translated
 
+* **SZ**
+   * Work on minimal working example for MOSL-GT (support for black-only patterns)
+
 ## Lessons learnt discussion on using TGGs for developing MOSL-GT
  * 20-30 TGG rules covered 40% of the SDM language
  * Build time was 5-6min
