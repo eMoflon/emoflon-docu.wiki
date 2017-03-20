@@ -17,7 +17,13 @@
    * Test maintenance
    * Efficiency improvements on consistency checking with TGGs
    * Foundational work for incremental consistency checking
-   * First experiments with TGGs operating on the pattern mathcer Democles 
+   * First experiments with TGGs operating on the pattern matcher Democles 
+
+* **LF**
+   * Schema.tgg Packages are now generated with a <project name> prefix
+   * Renamed CSP packages within our developer workspace to be more consistent
+        * Fixed all test workspaces
+   * Implemented marked patterns for ibex to check if elements have already been translated
 
 ## Lessons learnt discussion on using TGGs for developing MOSL-GT
  * 20-30 TGG rules covered 40% of the SDM language
