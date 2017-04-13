@@ -13,13 +13,20 @@ This page outlines the steps for releasing eMoflon.
   * You can find out what has changed since the last release, by going to https://github.com/eMoflon/emoflon-tool/issues and searching for *closed:>DATE_OF_LAST_RELEASE* (e.g., closed:>2016-12-29 for eMoflon 2.25.0)
 * **Update Version Numbers:** Make sure to update all version numbers in all *feature.xml* files and in *site.xml*
   * There should *not* be a release with the new version number here: https://github.com/eMoflon/emoflon-tool/releases/
-* **Create update site:** We use the standard Eclipse way to build the update site
+* **Create update site:** We use the standard Eclipse way to build the update site from the project *org.moflon.deployment.updatesite*
+  * *Note:* The ant script *AntUtilitiesBuild.xml* contains target for 
+    1. creating a ready-to-use archive containing all necessary files (e.g., *changelog.txt*), and 
+    2. cleaning all generated artefacts (to start over).
+  * (If you want to start over, open the *Outline* of *AntUtilitiesBuild.xml* and execute task *clean*)
   * Navigate to *site.xml*, right-click, *Plug-In Tools/Build Site*
-  * The ant script *AntUtilitiesBuild.xml* contains target for (i) creating a ready-to-use archive containing all necessary files (e.g., *changelog.txt*), and (ii) cleaning all generated artefacts (to start over).
-  * See *org.moflon.deployment.signing/README.md* for details.
+  * See *org.moflon.deployment.updatesite/README.md* for details.
 * **Signing:** Sign the created update site
   * You will need the confidential eMoflon keystore (located on the network share at *.../Projects/eMoflon/signing*)
   * See *org.moflon.deployment.signing/README.md* for details.
+* **Package update site:** Prepare a .zip file containing the update site
+  * Open to *org.moflon.deployment.updatesite/AntUtilitiesBuild.xml*
+  * Execute target *createArchive*
+  * The resulting .zip file is located in *org.moflon.deployment.updatesite/build*
 * **Install new eMoflon in Test Eclipse:** Take another (ideally fresh) Eclipse and install the just-signed eMoflon.
 * **Install eMoflon EA add-in** (only if changed!)
 * **Run tests:** Use the Test Eclipse to execute all test workspace
