@@ -45,7 +45,7 @@ This page outlines the steps for releasing eMoflon.
     * Tag name: emoflon_x.y.z
     * Release name: eMoflon x.y.z
     * Use the text of the previous release as template and update all URLs carefully
- * In the same way, create a tag of the handbook via https://github.com/eMoflon/emoflon-docu/releases
+  * In the same way, create a tag of the handbook via https://github.com/eMoflon/emoflon-docu/releases
 * **Post to Google group:**
   * Announce the new release on our Google group: https://groups.google.com/forum/#!forum/emoflon
 * **Update version number on Eclipse Marketplace:**
