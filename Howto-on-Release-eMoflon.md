@@ -32,7 +32,7 @@ This page outlines the steps for releasing eMoflon.
 * **Run tests:** Use the Test Eclipse to execute all test workspace
   * A sample script can be found in the developer workspace: */org.moflon.doc.workspace.configuration/autoTestRunner/eMoflonTestRunner.sample.ps1*. Note that you have to adjust the branch of the developer workspace to checkout. The branch name is appended via '@' to the name of the workspace.
   * See also: [All tests green](Howto-on-eMoflon-Testsuites)
-  * Test bootstrapping: Try to deploy eMoflon from the developer workspace that was created during 
+  * Test bootstrapping: Try to deploy eMoflon from the developer workspace that was created while running the tests
 * **Update handbook:** 
   * You may either re-use the current handbook (*https://github.com/eMoflon/eMoflon.github.io/tree/master/eclipse-plugin/beta/handbook*)...
   * ... or you may re-build the handbook by fetching *https://github.com/eMoflon/emoflon-docu/tree/master/Handbook* and compiling the LaTeX file *https://github.com/eMoflon/emoflon-docu/blob/master/Handbook/org.moflon.doc.handbook/src/eMoflonHandbook_mainFile.tex*
