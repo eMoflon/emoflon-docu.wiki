@@ -330,3 +330,69 @@ If all these points have been completed I would suggest a test phase in which al
  * Ecore2FujabaTransformation
  * **RK** Also: remove the CodeGen2 option from moflon properties
  * **RK** Also: remove Runtime from org.moflon.core.utilities
+
+## Feature-based view of eMoflon
+This is a feature- (not plugin-)based decomposition of eMoflon
+* Core (feature)
+ * Moflon MocaTree (P/MocaTree, P/org.moflon.core.moca.processing)
+ * Moflon Auto checkout (P/org.moflon.testing.autotester)
+ * Moflon EcoreUtils (auxiliary data structures; purely structural; P/org.moflon.core.ecoreutils)
+ * Moflon Properties (P/org.moflon.core.propertycontainer)
+ * Moflon Utilities (P/org.moflon.core.utilities; keep this small!!!)
+ * Moflon Eclipse Plugin Utilities (P/org.moflon.ide.plugins)
+ * Moflon IDE (dirty projects+git+ProjectNatureAndBuilderConfiguratorTask+MoflonBuilderUtils+Clean/FullBuild; P/org.moflon.ide.core; BLOB!)
+ * Moflon UI (MoflonPerspective+AntlrTextEditor+StringTemplateTextEditor+InjectionEditor+Handlers+Parser/Unparser+Preferences/Properties
+ * Moflon Viz Core (Languages)
+ * Moflon Viz (Abstract Syntax, Ecore)
+ * Moflon EMF codegen (P/org.moflon.ide.core -> "RepositoryBuilder" but without MOSL-GT/TGG)
+ * Moflon Antlr support (P/org.moflon.ide.core; TBD)
+ * Editor (MoflonTextEditor+Antlr+StringTemplate+Moca; P/org.moflon.ide.editor; TBD)
+ * Injection (P/org.moflon.core.injection, P/org.moflon.core.moca.inject; should be merged)
+   * Also in P/org.moflon.ide.core: JavaFileInjectionExtractor
+ * PSFs (Demo+Handbook)
+ * Democles Compiler (MetamodelLoader+MoflonClassGeneratorAdapter; P/org.moflon.sdm.compiler.eclipse)
+
+* Developer Tools (feature)
+ * Signing (P/org.moflon.deployment.signing)
+ * Docu (P/org.moflon.doc.workspace.configuration; OR: put it in GitHub wiki?)
+ * PSFs (testing)
+
+* MOSL Core (feature; separate to avoid Xtext dependency in Core)
+ * P/org.moflon.ide.mosl.core; TBD: What is the current state?
+
+* MOSL-GT (feature)
+ * MOSL-GT: XText language 
+ * MOSL-GT UI: Editor etc.
+ * MOSL-GT Transformation: XText to CF (and back?)
+ * MOSL-GT IDE: (MOSLGTBuilder/Nature, from P/org.moflon.core.injection)
+ * SDM compiler (pattern+controlflow+validation.result+eclipse; Whatever is needed)
+ * Democles Compiler (MetamodelLoader; P/org.moflon.sdm.compiler.eclipse)
+ * Control Flow (P/org.moflon.sdm.runtime.democles)
+ * CSP-Style Attribute Constraints (by Fred; P/org.moflon.sdm.constraints.*)
+ * Reverse Navigation (P/org.moflon.sdm.controlflow.reversenavigation; TBD)
+ * Democles pattern matchern (P/org.moflon.sdm.democles.patternmatcher; Facade)
+  * Reachability (P/org.moflon.sdm.democles.reachability.javabdd)
+
+* SDM and EA
+ * DFS data structures (P/org.moflon.core.dfs) and search ()
+ * Ecore to EA trafo (P/org.moflon.core.ecore2mocaxmi*)
+ * EA to Ecore trafo (P/org.moflon.core.mocatomoflon)
+ * EA addin (P/org.moflon.ide.eaaddin)
+ * Validation to EA (P/org.moflon.validation.validationplugin)
+ * Moflon IDE (.ea+MetaModelProjectUtil+ResourceFillingMocaToMoflonTransformation+RepositoryBuilder+Hooks); P/org.moflon.ide.core)
+ * Moflon UI (ExportHandler+MetamodelWizard; P/org.moflon.ide.ui)
+ * Viz (SDM)
+ * SDM compiler (validation.scope?+eclipse(SDMEnhancedEcoreResource);whatever is no longer needed)
+ * LiteralExpressionResolver
+ * SDMLanguage
+
+* TGG
+ * Testframework (P/org.moflon.testing.testframework)
+ * Moflon IDE (TripleGraphGrammarLoader; P/org.moflon.ide.core)
+ * Editor (DeltaEditor; P/org.moflon.ide.editor; TBD)
+ * Viz (TGG)
+ * P/org.moflon.tgg.*
+
+* To be removed/omitted
+ * Metamodel Evolution Support (P/org.moflon.ide.metamodelevolution.*)
+ * Velocity stuff
