@@ -5,13 +5,18 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 ## Important steps before decomposing eMoflon
 * **Migrate to Democles 0.5.0**: This is really, really important to be able to merge with Ibex
 * **Remove Antlr-based parsers (3 are in MoflonDev)**:
- * **Strategy:** Check in generated code (alongside .g files), then remove Antlr natures, then run tests.
- * AttributeConstraintsParser|Lexer.g: Will disappear together with EA
- * LiteralExpressionParser|Lexer.g: Will disappear together with EA, also very small, so could be handcoded?
- * XMLTreeGrammar.g: Used for TGG tests
- * InjectLexer|Parser.g: Important, used for injections. Re-develop with XText
-   * This will also entail rewriting part of the injection component.
-   * Maybe combine with ST-based generation of injections
+  * **Strategy:** Check in generated code (alongside .g files), then remove Antlr natures, then run tests.
+  * AttributeConstraintsParser|Lexer.g: Will disappear together with EA
+  * LiteralExpressionParser|Lexer.g: Will disappear together with EA, also very small, so could be handcoded?
+  * XMLTreeGrammar.g: Used for TGG tests
+  * InjectLexer|Parser.g: Important, used for injections. Re-develop with XText
+    * This will also entail rewriting part of the injection component.
+    * Maybe combine with ST-based generation of injections
+
+
+## What not to migrate
+  * StringTemplate editing support (e.g., due to https://marketplace.eclipse.org/content/liclipsetext)
+  * Metamodel Evolution Support (P/org.moflon.ide.metamodelevolution.*)
 
 ## Suggestion for repositories
 
@@ -106,7 +111,3 @@ This is a feature- (not plugin-)based decomposition of eMoflon
   * Editor (DeltaEditor; P/org.moflon.ide.editor; TBD)
   * Viz (TGG)
   * P/org.moflon.tgg.*
-
-* To be removed/omitted
-  * Metamodel Evolution Support (P/org.moflon.ide.metamodelevolution.*)
-  * Velocity stuff
