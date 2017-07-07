@@ -2,6 +2,17 @@
 
 The next step in modularizing eMoflon is to decompose the existing code base into separate repositories.
 
+## Important steps before decomposing eMoflon
+* **Migrate to Democles 0.5.0**: This is really, really important to be able to merge with Ibex
+* **Remove Antlr-based parsers (3 are in MoflonDev)**:
+ * **Strategy:** Check in generated code (alongside .g files), then remove Antlr natures, then run tests.
+ * AttributeConstraintsParser|Lexer.g: Will disappear together with EA
+ * LiteralExpressionParser|Lexer.g: Will disappear together with EA, also very small, so could be handcoded?
+ * XMLTreeGrammar.g: Used for TGG tests
+ * InjectLexer|Parser.g: Important, used for injections. Re-develop with XText
+   * This will also entail rewriting part of the injection component.
+   * Maybe combine with ST-based generation of injections
+
 ## Suggestion for repositories
 
 ### Core
