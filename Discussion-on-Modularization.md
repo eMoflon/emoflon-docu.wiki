@@ -18,7 +18,7 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 ## Suggestion for repositories
 
 ### Core
-* **emoflon-core**: Moca, Properties, Injection, Antlr, PSF files
+* **emoflon-core**: Moca, Properties, Injection, PSF files
 * **emoflon-core-ide**: Wizards, 
 * **emoflon-core-ui**: Menus, Workspace Installer, Editors (Antlr, Stringtemplate)
 * **emoflon-core-viz**: Dot,
