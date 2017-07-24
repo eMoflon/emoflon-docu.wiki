@@ -9,9 +9,6 @@ The next step in modularizing eMoflon is to decompose the existing code base int
   * AttributeConstraintsParser|Lexer.g: Will disappear together with EA
   * LiteralExpressionParser|Lexer.g: Will disappear together with EA, also very small, so could be handcoded?
   * XMLTreeGrammar.g: Used for TGG tests
-  * InjectLexer|Parser.g: Important, used for injections. Re-develop with XText
-    * This will also entail rewriting part of the injection component.
-    * Maybe combine with ST-based generation of injections
 
 
 ## What not to migrate
