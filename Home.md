@@ -25,6 +25,7 @@
 * [Howto: Auto-running the testsuites](Howto-on-eMoflon-Testsuites)
 * [Best Practices for Eclipse Plugin Development](Best-Practices-for-Eclipse-Plugin-Development)
 * [Best Practices for Git](Best-Practices-for-Git)
+* [Best Practices for Xtext](Best-Practices-for-Xtext)
 
 ### Current Development Activities
 
