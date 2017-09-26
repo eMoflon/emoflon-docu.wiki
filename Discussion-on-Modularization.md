@@ -28,8 +28,8 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 ### GT
 * **emoflon-gt-ide**: PSF files, build process
 * **emoflon-gt-compiler**: compiler (no dependency to frontend
-* **emoflon-gt-controlflow**: XText control flow language + viz + ... (everything related to frontend)
-* **emoflon-gt-patterns**: XText pattern language 
+* **emoflon-gt-ui-controlflow**: XText control flow language + viz + ... (everything related to frontend)
+* **emoflon-gt-ui-patterns**: XText pattern language 
 * ?? *emoflon-gt-ipm* (tbd): GT interpreter based on incremental pattern matching
 
 
