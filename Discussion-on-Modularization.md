@@ -18,35 +18,36 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 ## Suggestion for repositories
 
 ### Core
-* **emoflon-core**: Moca, Properties, Injection, PSF files
+* **emoflon-core**: Moca, Properties, Injection, EcoreUtils PSF files
 * **emoflon-core-ide**: Wizards, 
 * **emoflon-core-ui**: Menus, Workspace Installer, Editors (Antlr, Stringtemplate)
 * **emoflon-core-viz**: Dot,
-* **emoflon-core-emf**: EcoreUtils
 * **emoflon-devtools**: Signing, Scripts, Docu, Test Workspace PSFs
-* **emoflon-core-mosl**: Core components of all MOSL languages
+* ?? *emoflon-core-mosl*: Core components of all MOSL languages
 
 ### GT
-* **emoflon-gt-core**: PSF files, compiler, patterns, control flow
-* **emoflon-gt-mosl**: specification language and trafo
-* **emoflon-gt-ui**: editor
-* (**emoflon-gt-viz**: in the future maybe)
+* **emoflon-gt-ide**: PSF files, build process
+* **emoflon-gt-compiler**: compiler (no dependency to frontend
+* **emoflon-gt-controlflow**: XText control flow language + viz + ... (everything related to frontend)
+* **emoflon-gt-patterns**: XText pattern language 
+* ?? *emoflon-gt-ipm* (tbd): GT interpreter based on incremental pattern matching
+
 
 ### TGG
-* **emoflon-tgg-core**: TGG language
-* **emoflon-tgg-testing**: Testing
-* **emoflon-tgg-viz**: Dependency to PlantUML
-* **emoflon-tgg-mosl**: Specification language
-* **emoflon-tgg-tie** (currently most of org.moflon.tgg.*)
-* **emoflon-legacy** (for SDM and EA; necessary?)
-* **emoflon-ibex-viatra** (exists)
-* **emoflon-ibex-democles** (exists)
-* **emoflon-ibex-ui** (exists)
-* **emoflon-ibex-drools** (exists)
+* **emoflon-tie**: TGG language
+* **emoflon-sdm** (for SDM and EA)
+* **emoflon-ibex** (exists): Shared, eMoflon-specific component for ibex 
+* **emoflon-ibex-viatra** (exists): Viatra specific component for ibex 
+* **emoflon-ibex-democles** (exists): Democles-specific component for ibex 
+* **emoflon-ibex-ui** (exists): Independent and reusable GUI component for Triple Graph Grammars 
+* **emoflon-ibex-drools** (exists): Drools-specific component for ibex 
+* **emoflon-ibex-tests** (exists)
+* **emoflon-ibex-sirius** (exists): Viz
+* **emoflon-ibex-henshin** (exists): eMoflon-to-Henshin
 
 ### Misc
 * **emoflon-docu** (exists)
-* **emoflon-tests** (exists; split?)
+* **emoflon-tests** (exists): Tests for eMoflon compiler (SDM, CF, TIE)
 * **emoflon-examples** (exists)
 
 ## Feature-based view of eMoflon
