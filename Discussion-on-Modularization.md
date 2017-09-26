@@ -6,8 +6,8 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 * **Migrate to Democles 0.5.0**: This is really, really important to be able to merge with Ibex
 * **Remove Antlr-based parsers (3 are in MoflonDev)**:
   * **Strategy:** Check in generated code (alongside .g files), then remove Antlr natures, then run tests.
-  * AttributeConstraintsParser|Lexer.g: Will disappear together with EA
-  * LiteralExpressionParser|Lexer.g: Will disappear together with EA, also very small, so could be handcoded?
+  * AttributeConstraintsParser|Lexer.g: The attribute constraint language will be part of MOSL-GT
+  * LiteralExpressionParser|Lexer.g: Very small, so could be handcoded?
   * XMLTreeGrammar.g: Used for TGG tests
 
 
