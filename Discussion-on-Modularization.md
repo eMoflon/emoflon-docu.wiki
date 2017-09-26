@@ -18,18 +18,14 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 ## Suggestion for repositories
 
 ### Core
-* **emoflon-core**: Moca, Properties, Injection, EcoreUtils PSF files
-* **emoflon-core-ide**: Wizards, 
-* **emoflon-core-ui**: Menus, Workspace Installer, Editors (Antlr, Stringtemplate)
-* **emoflon-core-viz**: Dot,
-* **emoflon-devtools**: Signing, Scripts, Docu, Test Workspace PSFs
-* ?? *emoflon-core-mosl*: Core components of all MOSL languages
+* **[emoflon-core](https://github.com/eMoflon/emoflon-core)**: Moca, Properties, Injection, EcoreUtils PSF files
+  * We use repository to start with.
 
 ### GT
 * **emoflon-gt-ide**: PSF files, build process
 * **emoflon-gt-compiler**: compiler (no dependency to frontend
-* **emoflon-gt-ui-controlflow**: XText control flow language + viz + ... (everything related to frontend)
-* **emoflon-gt-ui-patterns**: XText pattern language 
+* **[emoflon-gt-ui-controlflow](https://github.com/eMoflon/emoflon-gt-ui-controlflow)**: Control flow language + viz + ... (everything related to frontend)
+* **[emoflon-gt-ui-pattern](https://github.com/eMoflon/emoflon-gt-ui-pattern)**: Pattern language + viz + ...
 * ?? *emoflon-gt-ipm* (tbd): GT interpreter based on incremental pattern matching
 
 
@@ -46,6 +42,7 @@ The next step in modularizing eMoflon is to decompose the existing code base int
 * **emoflon-ibex-henshin** (exists): eMoflon-to-Henshin
 
 ### Misc
+* **emoflon-devtools**: Signing, Scripts, Docu, Test Workspace PSFs
 * **emoflon-docu** (exists)
 * **emoflon-tests** (exists): Tests for eMoflon compiler (SDM, CF, TIE)
 * **emoflon-examples** (exists)
