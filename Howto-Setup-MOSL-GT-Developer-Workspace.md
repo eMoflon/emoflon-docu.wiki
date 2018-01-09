@@ -1,5 +1,3 @@
-***UNDER CONSTRUCTION***
-
 This is a quick tutorial on how to setup MOSL-GT for beta testing
 
 1. Open a fresh **Eclipse Oxygen 2** workspace
