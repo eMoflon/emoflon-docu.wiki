@@ -3,7 +3,7 @@ This is a quick tutorial on how to setup MOSL-GT for beta testing
 1. **Setup**: Install the following prerequisites in an **Eclipse Oxygen (2)**
    * eMoflon (2.32.0 or newer)
    * XText SDK
-1. Open a fresh **Eclipse Oxygen 2** workspace
+1. Open a **fresh workspace**
 1. **Source code**: Import all projects (*master* branch)
    * https://github.com/eMoflon/emoflon-gt-ui-pattern
    * https://github.com/eMoflon/emoflon-gt-ui-controlflow
@@ -16,4 +16,3 @@ This is a quick tutorial on how to setup MOSL-GT for beta testing
    * Import the following projects
       * org.moflon.demo.mgt.doublelinkedlistmodel (Contains the static Ecore model)
       * org.moflon.demo.doublelinkedlist.mgt.operations (Contains the operation implementations in the MCT and MPT files)
-       * Import XYZ
