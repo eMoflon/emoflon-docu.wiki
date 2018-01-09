@@ -14,6 +14,8 @@ This is a quick tutorial on how to setup MOSL-GT for beta testing
    * /org.moflon.gt.mosl.pattern.language/src/org/moflon/gt/mosl/pattern/language/GenerateMOSLPattern.mwe2
 1. **Runtime workspace**: Launch a fresh runtime workspace
    * Ignore the warning about the missing bundle *org.apache.xmlrpc*
-   * A minimal example can be found in the *emoflon-examples* repository (branch: *szander-moslgt-mpt-mcf-dev*)
-       * Import the Eclipse project *testMGTTest*
+   * A minimal example can be found in the *emoflon-examples* repository (branch: *master*)
+   * Import the following projects
+      * org.moflon.demo.mgt.doublelinkedlistmodel (Contains the static Ecore model)
+      * org.moflon.demo.doublelinkedlist.mgt.operations (Contains the operation implementations in the MCT and MPT files)
        * Import XYZ
