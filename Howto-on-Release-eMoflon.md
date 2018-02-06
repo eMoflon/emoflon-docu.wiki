@@ -40,6 +40,8 @@ This page outlines the steps for releasing eMoflon.
   * Checkout the repository *https://github.com/eMoflon/eMoflon.github.io*
   * Create a new subfolder *emoflon_x.y.z* in *https://github.com/eMoflon/eMoflon.github.io/tree/master/eclipse-plugin*
   * Replace the contents of folder *eclipse_plugin/beta* with the contents of *emoflon_x.y.z*
+* **Merge into master:**
+  * Merge your development/test branch into the master branch.
 * **Tag the release:** 
   * Create tag via https://github.com/eMoflon/emoflon-tool/releases/
     * Tag name: emoflon_x.y.z
