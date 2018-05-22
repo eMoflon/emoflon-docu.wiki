@@ -9,6 +9,7 @@
 ## eMoflon Developer Resources
 
 * [Howto: Setup MOSL-GT developer workspace](Howto-Setup-MOSL-GT-Developer-Workspace)
+* [Howto: Setup Developer Workspace for eMoflon Tool](Howto-on-Setting-Up-a-Developer-Workspace-for-eMoflon-Tool)
 
 ### Hacker Days
 
