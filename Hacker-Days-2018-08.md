@@ -1,5 +1,6 @@
 ## Tasks
 * Roland
+  * Discuss open-sourcing of SDM2CPN tool.
   * Check whether it makes sense to implement complex attribute constraints.
   * https://github.com/eMoflon/emoflon-core/issues/95
   * https://github.com/eMoflon/emoflon-core/issues/92
