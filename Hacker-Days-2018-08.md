@@ -1,13 +1,12 @@
 ## Tasks
 * Roland
-  * Discuss open-sourcing of SDM2CPN tool.
-  * Check whether it makes sense to implement complex attribute constraints.
+  * Discuss open-sourcing of eMoflon2CPN tool.
+    * Setup GH repo https://github.com/eMoflon/emoflon2cpn/
+    * Philipp will push the code there soon.
   * eMoflon Core
      * See pull request https://github.com/eMoflon/emoflon-core/pull/97
   * eMoflon::TIE-SDM  
-     * https://github.com/eMoflon/emoflon-tool/issues/342
-     * https://github.com/eMoflon/emoflon-tool/issues/341
-     * https://github.com/eMoflon/emoflon-tool/issues/340
+     * See pull request https://github.com/eMoflon/emoflon-tool/pull/343
 
 * David
    * Finish implementation for red and green patterns in eMoflon/TIE-GT
