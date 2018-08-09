@@ -18,4 +18,14 @@
    * Finish implementation for red and green patterns in eMoflon/TIE-GT
    * Start working on more complex control flow for eMoflon/TIE-GT
 
+* Lars
+   * Implementation of a local pattern-matcher for short-cut-rules
+
+* Sebastian
+   * First steps towards NeoEMF in eMoflon
+
+
+
+
+
 
